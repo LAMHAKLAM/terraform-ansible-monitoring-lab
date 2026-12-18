@@ -33,8 +33,8 @@ resource "aws_security_group" "lab_sg" {
     cidr_blocks = ["0.0.0.0/0"]
   }
   ingress {
-    from_port   = 8        # ICMP Type 8 = Echo Request (ping)
-    to_port     = 0        # ICMP Code 0
+    from_port   = 8 # ICMP Type 8 = Echo Request (ping)
+    to_port     = 0 # ICMP Code 0
     protocol    = "icmp"
     cidr_blocks = ["0.0.0.0/0"]
   }
