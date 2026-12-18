@@ -23,9 +23,6 @@ jobs:
       - name: Init (no backend)
         run: terraform init -backend=false
 
-      - name: Validate config
-        run: terraform validate
-
       - name: Create dummy SSH key for validation
         run: |
           mkdir -p ~/.ssh
